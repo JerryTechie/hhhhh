@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --glass: rgba(255,255,255,0.06);
+  --border: rgba(255,255,255,0.12);
+}
+
+body{
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(124,156,255,0.15), transparent 60%),
+    radial-gradient(1000px 500px at -10% 20%, rgba(52,211,153,0.14), transparent 60%),
+    linear-gradient(160deg, #0f172a, #0b1220);
+}
+
+.kp-card{
+  @apply rounded-2xl p-5 border;
+  background: linear-gradient(180deg, rgba(255,255,255,0.08), rgba(255,255,255,0.05));
+  border-color: var(--border);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+
+.kp-button{
+  @apply w-full font-semibold rounded-xl py-3 px-4 text-white;
+  background: linear-gradient(135deg, #7c9cff, #5f86ff);
+  box-shadow: 0 12px 28px rgba(124,156,255,.26);
+}
+.kp-button:active{ transform: translateY(1px) }
+
+.kp-dot{
+  @apply w-2 h-2 rounded-full;
+  background: radial-gradient(circle at 20% 20%, #9ef6ce, #34d399);
+}
